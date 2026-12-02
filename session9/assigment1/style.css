@@ -1,0 +1,136 @@
+body{
+    background-color:#F4F6F8 ;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    border-bottom: 1px rgb(217, 203, 203) solid;
+    margin:0px;
+    padding: 7px;
+}
+main{
+    margin-block:20px ;
+}
+.title{
+    margin-block: 0px;
+    
+}
+.Bigtitle{
+    color: #12560E;
+}
+
+.page{
+    text-decoration: none;
+    
+    padding-inline: 10px;
+     color:#526775;
+    
+}
+.disreption{
+    background-color: #E5F3F0 ;
+    border-radius: 14px;
+    border:2px #C4E2DD solid;
+    padding-inline: 20px;
+}
+.textDisreption{
+    color:#405E69;
+}
+.titlecards{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.card{
+background-color: white;
+border-radius: 10px;
+padding: 10px;
+border:2px #DCE4E9 solid;
+}
+.cards{
+    display: grid;
+    gap:10px;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.activation{
+    background-color:#F0F3F6;
+    color:#405766;
+    font-size: 13px;
+    border-radius: 15px;
+    padding: 7px;
+}
+.topcard{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.course{
+    color:#12560E;
+    background-color: #E5F3F0;
+    border-radius: 10px;
+    padding: 7px 10px;
+    font-size: 15px;
+
+}
+.titlecard{
+    color:#193344;
+    font-size: 20px;
+    font-weight: 900;
+}
+.titledisreption{
+    color:#193344;
+
+}
+hr{
+    
+    border:1px #E3E9EE solid;
+}
+.finalBox{
+    color:white;
+    background-color:#193D50;
+    border-radius: 10px;
+    margin-block: 20px;  
+    padding: 10px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.disreptionFinalBox{
+    color:#DCE9FE;
+}
+.btn{
+    color:rgb(4, 59, 85);
+    background-color: white;
+    border-radius:15px;
+    border:0px;
+    font-size:20px;
+    padding: 7px;
+
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10px;
+}
+.endBox{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+@media (max-width:500px){
+    .cards{
+    display: grid;
+    gap:10px;
+    grid-template-columns: 1fr;
+    width: 100%;
+    }}
+
+
+.smalltext{
+    color:#526775;
+}
