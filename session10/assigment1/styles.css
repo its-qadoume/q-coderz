@@ -1,0 +1,176 @@
+body{
+ margin: 0px;   
+}
+nav{
+background-color:white;
+padding:0px 30px ;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+main{
+background-color:#F5F3FF;
+padding:30px ;
+display: flex;
+flex-direction: column;
+gap: 20px;
+border-block:1px solid #DDD6FE;
+
+}
+footer{
+background-color:#F5F3FF;
+padding:30px ;
+color:#6b6475;
+}
+/* nav */
+.Ntitle1{
+    color:#6D28D9;
+    font-size: 30px;
+    font-weight: 700;
+}
+.Ntitle2{
+    color:#6b6475;
+    font-size: 15px;
+}
+/* first - div */
+.D1title1{
+ color:#6D28D9;
+font-size: 15px;
+margin-block: 10px;
+font-weight: 600;
+
+}
+.D1title2{
+color:#241B35;
+font-size: 30px;
+margin-block: 10px;
+}
+.D1title3{
+font-size: 15px;
+color:#6b6475;
+margin-block: 10px;
+}
+/* second-div */
+.cards{
+display: grid;
+gap: 20px;
+grid-template-columns: repeat(3 ,1fr);
+justify-items: center;
+
+
+}
+.card{
+padding: 20px;
+border: 2px solid #DDD6FE;
+border-radius: 25px;
+background-color: white;
+width: 370px;
+
+
+}
+.card:hover{
+position: relative;
+bottom: 25px;
+border:2px solid #6D28D9;
+}
+.D2t1{
+    color:#6D28D9;
+    background-color: #EDE9FE;
+    border-radius: 20px;
+    padding:0px 9px;
+    font-weight: 500;
+    justify-self:end ;
+    align-items: start;
+    font-size: 15px;
+    
+
+}
+.D2t2{
+ color:#6D28D9;
+    background-color: #EDE9FE;
+    border-radius: 15px;
+    padding: 15px;
+    font-size: 15px;
+    justify-self: start;
+    align-self: center;
+    
+
+}
+.h1{
+    margin: 0px;
+}
+.D2t3{
+color:#241B35;
+font-size: 22px;
+font-weight: 800;
+}
+.D2t4{
+font-size: 13px;
+color:#6b6475 ;
+
+}
+.D2t5{
+border: 2px solid #DDD6FE;
+color:#6b6475 ;
+padding: 10px;
+border-radius: 20px;
+height: 80px;
+overflow: auto;
+}
+/* price */
+.D2t6{
+    display: flex;
+    place-items: end start;
+    gap: 8px;
+    margin-block:20px;
+}
+.D2t6-1{
+color: #6D28D9;
+font-size: 30px;
+margin-block:0px; 
+}
+.D2t6-2{
+color: #6D28D9;
+margin-block:0px;
+}
+/* button */
+button{
+background-color: #6D28D9;
+color: white;
+border-radius: 10px;
+border: 0px;
+font-size:25px ;
+padding: 5px 15px;
+width: 100%;
+}
+/* therd-div */
+.div3{
+    border-radius: 20px;
+    background-color: #EDE9FE;
+    padding: 15px;
+    margin-block:20px;
+    justify-content: center;
+}
+
+.D3title1{
+color:#241B35;
+font-size: 25px;
+font-weight: 600;
+margin-bottom:0px;
+
+} 
+
+.D3title1{
+color: #241B35;
+margin-block:0px;
+}
+@media (max-width:500px){
+  
+
+.cards{
+display: grid;
+gap: 20px;
+grid-template-columns: 1fr;
+
+}
+}
